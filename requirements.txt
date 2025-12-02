@@ -1,0 +1,37 @@
+# Ames Housing Price Prediction - Requirements
+# 
+# I carefully selected these dependencies because:
+# - Core data science stack for professional ML projects
+# - Interactive web development for portfolio demonstration
+# - Visualization libraries for compelling presentations
+# - Model persistence and deployment tools
+
+# Core Data Science Stack
+pandas>=1.3.0              # I use pandas because: essential for data manipulation and analysis
+numpy>=1.21.0               # I use numpy because: fundamental for numerical computing and arrays
+scipy>=1.7.0                # I use scipy because: statistical functions and scientific computing
+
+# Machine Learning
+scikit-learn>=1.0.0         # I use scikit-learn because: industry standard for ML algorithms
+joblib>=1.0.0               # I use joblib because: efficient model serialization and persistence
+
+# Visualization
+matplotlib>=3.4.0           # I use matplotlib because: fundamental plotting library
+seaborn>=0.11.0             # I use seaborn because: beautiful statistical visualizations
+plotly>=5.0.0               # I use plotly because: interactive plots for web applications
+
+# Web Application
+streamlit>=1.15.0           # I use streamlit because: rapid ML app development and deployment
+
+# Data Quality and Profiling
+ydata-profiling>=4.0.0      # I use ydata-profiling because: comprehensive automated EDA reports
+missingno>=0.5.0            # I use missingno because: specialized missing data visualization
+
+# Optional but Recommended
+# jupyter>=1.0.0            # For notebook development (if needed)
+# ipykernel>=6.0.0          # For Jupyter kernel support
+
+# Development and Quality
+# pytest>=6.0.0             # For testing (if adding tests)
+# black>=21.0.0             # For code formatting
+# flake8>=3.9.0             # For code linting
